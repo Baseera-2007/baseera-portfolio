@@ -2955,3 +2955,268 @@
     background: #e5efff;
   }
 }
+
+
+/* ==========================================
+   PREMIUM GLASSMORPHISM PORTFOLIO THEME
+   Soft Blue | Lavender | Rose
+   Desktop + Tablet + Mobile
+========================================== */
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(172, 194, 235, 0.42), transparent 48%),
+    radial-gradient(ellipse at 85% 80%, rgba(202, 180, 226, 0.38), transparent 48%),
+    linear-gradient(120deg, #D8E5F6, #E8E2F4, #DCE9F6);
+
+  background-size: 200% 200%;
+  animation: heroFlow 24s ease infinite;
+}
+
+@keyframes heroFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+
+/* ==========================================
+   ABOUT
+========================================== */
+
+.about {
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(178, 196, 230, 0.38), transparent 50%),
+    radial-gradient(ellipse at 10% 85%, rgba(207, 190, 226, 0.35), transparent 48%),
+    linear-gradient(120deg, #DDE9F6, #E9EAF7, #E2E5F4);
+
+  background-size: 200% 200%;
+  animation: aboutFlow 28s ease infinite;
+}
+
+@keyframes aboutFlow {
+  0%, 100% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+}
+
+
+/* ==========================================
+   SKILLS
+========================================== */
+
+.skills {
+  background:
+    radial-gradient(ellipse at 15% 80%, rgba(187, 198, 231, 0.38), transparent 48%),
+    radial-gradient(ellipse at 85% 15%, rgba(213, 190, 225, 0.32), transparent 48%),
+    linear-gradient(120deg, #E0E8F6, #EAE5F4, #DFEAF5);
+
+  background-size: 200% 200%;
+  animation: skillsFlow 30s ease infinite;
+}
+
+@keyframes skillsFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+
+/* ==========================================
+   PROJECTS
+========================================== */
+
+.projects {
+  background:
+    radial-gradient(ellipse at 80% 15%, rgba(195, 180, 226, 0.38), transparent 48%),
+    radial-gradient(ellipse at 15% 85%, rgba(174, 197, 231, 0.4), transparent 48%),
+    linear-gradient(120deg, #E4E1F3, #DFE9F7, #EAE3F2);
+
+  background-size: 200% 200%;
+  animation: projectsFlow 27s ease infinite;
+}
+
+@keyframes projectsFlow {
+  0%, 100% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+}
+
+
+/* ==========================================
+   CERTIFICATES
+========================================== */
+
+.certificates {
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(195, 178, 224, 0.38), transparent 48%),
+    radial-gradient(ellipse at 85% 85%, rgba(182, 199, 231, 0.4), transparent 48%),
+    linear-gradient(120deg, #E9E1F2, #E4E8F6, #EFE3F0);
+
+  background-size: 200% 200%;
+  animation: certificatesFlow 30s ease infinite;
+}
+
+@keyframes certificatesFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+
+/* ==========================================
+   INTERNSHIP
+========================================== */
+
+.internship {
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(177, 199, 229, 0.42), transparent 48%),
+    radial-gradient(ellipse at 15% 85%, rgba(201, 185, 224, 0.34), transparent 48%),
+    linear-gradient(120deg, #DCE8F4, #E5E7F4, #E1EAF3);
+
+  background-size: 200% 200%;
+  animation: internshipFlow 29s ease infinite;
+}
+
+@keyframes internshipFlow {
+  0%, 100% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+}
+
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.contact {
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(219, 190, 202, 0.4), transparent 48%),
+    radial-gradient(ellipse at 85% 85%, rgba(194, 183, 224, 0.38), transparent 48%),
+    linear-gradient(120deg, #F0E4E2, #EAE3F1, #F1E7E0);
+
+  background-size: 200% 200%;
+  animation: contactFlow 30s ease infinite;
+}
+
+@keyframes contactFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+
+/* ==========================================
+   PREMIUM FROSTED GLASS NAVBAR
+========================================== */
+
+.navbar {
+  background: rgba(221, 230, 246, 0.58);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.48);
+
+  box-shadow:
+    0 5px 25px rgba(91, 105, 145, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+
+  transition: background 0.35s ease, box-shadow 0.35s ease;
+  z-index: 1000;
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 2px;
+
+  background: linear-gradient(90deg, #718DBD, #A38AC5);
+  border-radius: 10px;
+
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #667FAF;
+}
+
+
+/* LOGO */
+
+.nav-logo {
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   MOBILE + TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .certificates,
+  .internship,
+  .contact {
+    background-size: 200% 200%;
+  }
+
+  .navbar {
+    background: rgba(221, 230, 246, 0.72);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+  }
+
+  .nav-links {
+    background: rgba(222, 228, 243, 0.88);
+    backdrop-filter: blur(24px) saturate(145%);
+    -webkit-backdrop-filter: blur(24px) saturate(145%);
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+
+    box-shadow:
+      0 12px 32px rgba(83, 98, 139, 0.14),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5);
+
+    border-radius: 16px;
+  }
+}
+
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .certificates,
+  .internship,
+  .contact {
+    animation: none !important;
+  }
+
+}
