@@ -318,10 +318,6 @@ function App() {
 
           <a href="#certificates" onClick={closeMenu}>Certificates</a>
 
-          <a href="#contact" className="mobile-connect" onClick={closeMenu}>
-            Let's Connect ↗
-          </a>
-
         </div>
 
         {/* Desktop Connect Button */}
@@ -975,7 +971,7 @@ function App() {
                           </span>
 
                         </button>
-                        
+
                       </div>
 
                     </div>
