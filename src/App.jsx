@@ -3,13 +3,42 @@ import { useState } from 'react'
 import './App.css'
 
 
+import academicStar from "./assets/certificates/academic/academic_star_25-26.jpg";
+import aboveBeyond from "./assets/certificates/academic/above_and_beyond_25-26.jpg";
+
+import biztambola from "./assets/certificates/participation/biztambola.jpg";
+import codeAuction from "./assets/certificates/participation/code_auction.jpg";
+import escapeRoom from "./assets/certificates/participation/escape_room.jpg";
+import esn from "./assets/certificates/participation/ESN.jpg";
+import ieee from "./assets/certificates/participation/IEEE.jpg";
+import kreativ from "./assets/certificates/participation/kreativ'26.jpg";
+import nexora from "./assets/certificates/participation/nexora'25.jpg";
+import scienceDay from "./assets/certificates/participation/science_day.jpg";
+import scimit from "./assets/certificates/participation/scimit'26.jpg";
+import shortFilm from "./assets/certificates/participation/short_film.jpg";
+import techbiz from "./assets/certificates/participation/techbiz.jpg";
+import viyugam from "./assets/certificates/participation/viyugam'26.jpg";
+
+import bms from "./assets/certificates/courses/BMS.jpg";
+import bmsEs from "./assets/certificates/courses/BMS-ES.jpg";
+import infosysAi from "./assets/certificates/courses/infosys_ai_first_software_engineering.jpg";
+import infosysApplied from "./assets/certificates/courses/infosys_applied_generative_AI.jpg";
+import infosysIntro from "./assets/certificates/courses/infosys_intro_to_openai_gpt_models.jpg";
+import infosysGpt3 from "./assets/certificates/courses/infosys_openai_generative_pre_trained_transformer.jpg";
+import infosysPrompt from "./assets/certificates/courses/infosys_prompt_engineering.jpg";
+import nptelDesign from "./assets/certificates/courses/nptel_design.jpg";
+import nptelIot from "./assets/certificates/courses/nptel_IOT.jpg";
+import nptelPython from "./assets/certificates/courses/nptel_python.jpg";
+import nxtwave from "./assets/certificates/courses/nxtwave certificate.jpg";
+
+
 const certificateData = {
   academic: [
     {
       title: "Academic Star Award",
       issuer: "Sethu Institute of Technology",
       year: "2025–2026",
-      image: ""
+      image: academicStar
     },
     {
       title: "Academic Star Award",
@@ -21,7 +50,7 @@ const certificateData = {
       title: "Above & Beyond Award",
       issuer: "Sethu Institute of Technology",
       year: "2025–2026",
-      image: ""
+      image: aboveBeyond
     },
     {
       title: "Above & Beyond Award",
@@ -36,73 +65,73 @@ const certificateData = {
       title: "Volunteer – International Conference and Awards",
       issuer: "ESN Publications & Saneventz",
       year: "2026",
-      image: ""
+      image: esn
     },
     {
       title: "KREATIV'26 – Technical Symposium",
       issuer: "Kamaraj College of Engineering",
       year: "2026",
-      image: ""
+      image: kreativ
     },
     {
       title: "2nd Place – Short Film Competition",
       issuer: "World Space Week – SDSC SHAR, ISRO",
       year: "2026",
-      image: ""
+      image: shortFilm
     },
     {
       title: "Code Auction – SYNKRONIX'26",
       issuer: "Anna University Regional Campus",
       year: "2026",
-      image: ""
+      image: codeAuction
     },
     {
       title: "Escape Room – SYNKRONIX'26",
       issuer: "Anna University Regional Campus",
       year: "2026",
-      image: ""
+      image: escapeRoom
     },
     {
       title: "Paper Presentation",
       issuer: "IEEE Student Branch, Sethu Institute of Technology",
       year: "2026",
-      image: ""
+      image: ieee
     },
     {
       title: "TechBiz'25 – Technical Symposium",
       issuer: "Sethu Institute of Technology",
       year: "2025",
-      image: ""
+      image: techbiz
     },
     {
       title: "2nd Prize – BizTambola",
       issuer: "TechBiz, Sethu Institute of Technology",
       year: "2025",
-      image: ""
+      image: biztambola
     },
     {
       title: "Best Project – Project Expo",
       issuer: "Department of Science and Humanities, SIT",
       year: "2025",
-      image: ""
+      image: scienceDay
     },
     {
       title: "Tech Spark – Nexora'25",
       issuer: "Mangayarkarasi College of Engineering",
       year: "2025",
-      image: ""
+      image: nexora
     },
     {
       title: "Market Mania – Viyugam'26",
       issuer: "Solamalai College of Engineering",
       year: "2026",
-      image: ""
+      image: viyugam
     },
     {
       title: "Project Expo – SCIMIT'26",
       issuer: "Manakula Vinayagar Institute of Technology",
       year: "2026",
-      image: ""
+      image: scimit
     }
   ],
 
@@ -111,75 +140,74 @@ const certificateData = {
       title: "Joy of Computing using Python",
       issuer: "NPTEL",
       year: "2025",
-      image: ""
+      image: nptelPython
     },
     {
       title: "Introduction to Internet of Things",
       issuer: "NPTEL",
       year: "2026",
-      image: ""
+      image: nptelIot
     },
     {
       title: "Design and Implementation of Human-Computer Interfaces",
       issuer: "NPTEL",
       year: "2026",
-      image: ""
+      image: nptelDesign
     },
     {
       title: "Build Your Own Responsive Website",
       issuer: "NxtWave",
       year: "2024",
-      image: ""
+      image: nxtwave
     },
     {
       title: "Bajaj Manufacturing Systems",
       issuer: "Bajaj",
       year: "2026",
-      image: ""
+      image: bms
     },
     {
       title: "Bajaj Manufacturing Systems – Employability Skills",
       issuer: "Bajaj",
       year: "2026",
-      image: ""
+      image: bmsEs
     },
     {
       title: "Applied Generative AI",
       issuer: "Infosys",
       year: "2026",
-      image: ""
+      image: infosysApplied
     },
     {
       title: "OpenAI GPT-3 for Developers",
       issuer: "Infosys",
       year: "2026",
-      image: ""
+      image: infosysGpt3
     },
     {
       title: "AI-First Software Engineering",
       issuer: "Infosys",
       year: "2026",
-      image: ""
+      image: infosysAi
     },
     {
       title: "Introduction to OpenAI GPT Models",
       issuer: "Infosys",
       year: "2026",
-      image: ""
+      image: infosysIntro
     },
     {
       title: "Prompt Engineering",
       issuer: "Infosys",
       year: "2026",
-      image: ""
+      image: infosysPrompt
     }
   ]
 };
 
-
 const internshipData = [
   {
-    company: "AlphaGnito Technologies Pvt. Ltd.",
+    company: "Alphagnito Technologies Pvt. Ltd.",
     role: "Product Testing Intern",
     duration: "20 May 2026 – 19 June 2026",
     period: "1 Month",
