@@ -2755,3 +2755,203 @@
 .navbar .nav-logo {
   margin-right: auto;
 }
+
+/* =========================================
+   MOBILE VIEW - FINAL FIXES
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* NAVBAR MENU BUTTON */
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e1eaf5;
+    border-radius: 9px;
+    background: #f5f8fd;
+    color: #2865d9;
+    font-size: 23px;
+    line-height: 1;
+    box-shadow: none;
+  }
+
+  .menu-toggle.active {
+    background: #edf4fd;
+    color: #2865d9;
+  }
+
+  /* FEATURED PROJECTS ARROWS */
+  .project-arrow {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    z-index: 5;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .project-arrow.left-arrow {
+    left: 5px;
+  }
+
+  .project-arrow.right-arrow {
+    right: 5px;
+  }
+
+  /* INTERNSHIP WIDTH FIX */
+  .internship-container {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .internship-carousel {
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
+  }
+
+  .internship-slider {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .internship-track {
+    width: 100%;
+  }
+
+  .internship-slide {
+    width: 100%;
+    min-width: 100%;
+    padding: 4px;
+  }
+
+  .internship-card {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 24px 20px;
+    box-sizing: border-box;
+  }
+
+  .internship-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .internship-certificate {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .internship-arrow {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    flex-shrink: 0;
+  }
+}
+
+/* SMALL MOBILE WIDTH */
+@media (max-width: 480px) {
+
+  .internship {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .internship-carousel {
+    gap: 6px;
+  }
+
+  .internship-card {
+    padding: 22px 17px;
+  }
+
+  .internship-arrow {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+
+  .project-arrow {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+}
+
+/* =========================================
+   MOBILE NAVIGATION - PROFESSIONAL MENU
+========================================= */
+
+@media (max-width: 768px) {
+
+  .navbar .nav-links {
+    width: 100%;
+    padding: 20px 7% 25px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    border-top: 1px solid #edf1f6;
+    border-bottom: 1px solid #e5ebf3;
+    box-shadow: 0 12px 25px rgba(29, 49, 84, 0.09);
+  }
+
+  .navbar .nav-links.active {
+    display: flex;
+  }
+
+  .navbar .nav-links > a {
+    width: 100%;
+    max-width: 430px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #475569;
+    font-size: 15px;
+    font-weight: 550;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+
+  .navbar .nav-links > a:hover,
+  .navbar .nav-links > a:active {
+    background: #eff5fd;
+    color: #2865d9;
+  }
+
+  /* Let's Connect - Highlighted Menu Item */
+  .navbar .nav-links > a.mobile-connect {
+    margin-top: 8px;
+    padding: 13px 18px;
+    border: 1px solid #d5e4f7;
+    background: #f2f7ff;
+    color: #2865d9;
+    font-weight: 650;
+  }
+
+  .navbar .nav-links > a.mobile-connect:hover {
+    background: #e5efff;
+  }
+}
