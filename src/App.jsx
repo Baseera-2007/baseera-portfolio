@@ -668,7 +668,7 @@ function App() {
 
               <div className="project-info">
 
-                <h3>CSBS CGPA Analytics System</h3>
+                <h3>CGPA Analytics System</h3>
 
                 <p>
                   A web-based academic management system that
